@@ -25,7 +25,7 @@ Heaven's Door is an Automated Vulnerability & Reconnaissance Framework is a deco
 | **2. Correlation** | 🟢 Completed | Ingests JSON scan data and retrieves active CVE identifiers via the NVD database API using `virtualMatchString`. |
 | **3. Validation** | 🟢 Completed | A dynamic plugin registry that parses CVEs and routes them to safe Python PoC scripts for non-destructive verification against Docker targets. |
 | **4. Reporting** | 🟢 Completed | Translates aggregated JSON data into NIST/CIS compliant executive summaries and technical remediation steps. |
-| **5. Dashboard** | 🟡 Testing | A React/Next.js frontend interface bridging the Python orchestrator for live progress tracking and risk visualization. |
+| **5. Dashboard** | 🟢 Completed | A React/Next.js frontend interface bridging the Python orchestrator for live progress tracking and risk visualization. |
 
 # Directory Structure
 ```text
