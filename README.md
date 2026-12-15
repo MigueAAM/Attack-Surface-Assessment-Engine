@@ -217,4 +217,6 @@ docker compose up --build   # http://localhost:8000
 
 **Free hosting:** `render.yaml` is a Render Blueprint for a free Docker web service (New > Blueprint, pick this repo). Free instances sleep when idle and `data/` is ephemeral, so reports reset on redeploy.
 
+**PDF export:** `wkhtmltopdf` is not packaged for Debian 13, so the image serves HTML/Markdown reports only; PDF download returns 503.
+
 **Security notes:** scans are restricted by `ScopeGuard` to private/loopback ranges, so a hosted instance cannot scan the public internet. The dashboard has no authentication yet; put it behind an access layer before sharing the URL. Only scan systems you are authorized to test.
