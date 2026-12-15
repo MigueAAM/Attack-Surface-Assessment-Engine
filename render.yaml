@@ -1,0 +1,8 @@
+# Render Blueprint: free-tier web service built from the root Dockerfile.
+# Free instances sleep when idle and have an ephemeral disk (data/ resets on redeploy).
+services:
+  - type: web
+    name: heavens-door
+    runtime: docker
+    plan: free
+    healthCheckPath: /openapi.json

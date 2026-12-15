@@ -206,3 +206,15 @@ from the same target and run.
 - **GitHub:** [@MigueAAM](https://github.com/MigueAAM)  
 - **LinkedIn:** [Miguel Arcos](https://linkedin.com/in/miguel-arcos)  
 - **Email:** arcos-miguel@outlook.com
+
+# Deployment (free tier)
+
+The root `Dockerfile` builds the React dashboard and serves it together with the FastAPI API on one port.
+
+```bash
+docker compose up --build   # http://localhost:8000
+```
+
+**Free hosting:** `render.yaml` is a Render Blueprint for a free Docker web service (New > Blueprint, pick this repo). Free instances sleep when idle and `data/` is ephemeral, so reports reset on redeploy.
+
+**Security notes:** scans are restricted by `ScopeGuard` to private/loopback ranges, so a hosted instance cannot scan the public internet. The dashboard has no authentication yet; put it behind an access layer before sharing the URL. Only scan systems you are authorized to test.
